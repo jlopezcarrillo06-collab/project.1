@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>West Coast Hats — Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top site-nav">
+        <div class="container">
+          <a class="navbar-brand text-dark" href="#hero">West Coast Hats</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="#navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link text-dark" href="#about">About</a></li>
+              <li class="nav-item"><a class="nav-link text-dark" href="#services">Services</a></li>
+              <li class="nav-item"><a class="nav-link text-dark" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="hero d-flex align-items-center text-white">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+              <h1 class="display-4 fw-bold">West Coast Hats</h1>
+              <p class="lead">Handcrafted hats inspired by coastal style — quality you can wear.</p>
+              <a class="btn btn-outline-light btn-lg" href="#contact">Order / Contact</a>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="images/greenhat2.webp" class="img-fluid" style="height: 400px; object-fit: cover;" alt="Green Hat">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="py-5" style="background-image: url('images/darkforest.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+              <img src="images/losangeles.webp" class="img-fluid rounded" alt="Storefront - Los Angeles">
+            </div>
+            <div class="col-md-6" style="background: linear-gradient(180deg, #1f352b 0%, #2e4f42 100%); color: white; padding: 2rem; border: 2px solid #1f352b; border-radius: 8px;">
+              <h2 style="color: white;">Welcome to West Coast Hats</h2>
+              <p>Our hats are designed to combine style, comfort, and everyday functionality. From warm, cozy beanies perfect for colder days to classic baseball caps that offer a timeless look and sun protection, we have options for every season and style. Our collection also includes relaxed bucket hats for a laid-back vibe and versatile billed hats that work for both casual wear and outdoor activities. Whether you're looking to stay warm, shield your eyes from the sun, or complete your outfit, our hats deliver quality, comfort, and modern style.</p>
+              <p class="mb-0">Open by appointment and online orders. Visit us to try on our latest collection.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services / Products -->
+      <section id="services" class="py-5" style="background-image: url('images/darkforest.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="container">
+          <h2 class="mb-4 text-center" style="color: white;">Our Collection</h2>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card h-100 shadow-sm product-card">
+                <img src="images/bluehat.webp" class="card-img-top p-4 product-image" style="cursor: pointer;" data-bs-toggle="modal" data-bs-target="#productModal1" alt="Classic Baseball Cap">
+                <div class="card-body" style="background: linear-gradient(180deg, #1f352b 0%, #2e4f42 100%); color: white; border: 2px solid #1f352b; border-radius: 8px;">
+                  <h5 class="card-title" style="color: white;">Classic Baseball Cap</h5>
+                  <p class="card-text" style="color: white;">Timeless and versatile, our baseball caps offer perfect sun protection and a clean, casual look. Great for any season and every outfit.</p>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                  <a href="#contact" class="btn btn-primary">Order</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100 shadow-sm product-card">
+                <img src="images/greenhat.webp" class="card-img-top p-4 product-image" style="cursor: pointer;" data-bs-toggle="modal" data-bs-target="#productModal2" alt="Relaxed Bucket Hat">
+                <div class="card-body" style="background: linear-gradient(180deg, #1f352b 0%, #2e4f42 100%); color: white; border: 2px solid #1f352b; border-radius: 8px;">
+                  <h5 class="card-title" style="color: white;">Relaxed Bucket Hat</h5>
+                  <p class="card-text" style="color: white;">Laid-back and comfortable with excellent sun protection. Perfect for beach days, outdoor adventures, and a casual, relaxed vibe.</p>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                  <a href="#contact" class="btn btn-primary">Order</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card h-100 shadow-sm product-card">
+                <img src="images/beanie.webp" class="card-img-top p-4 product-image" style="cursor: pointer;" data-bs-toggle="modal" data-bs-target="#productModal3" alt="Cozy Beanie">
+                <div class="card-body" style="background: linear-gradient(180deg, #1f352b 0%, #2e4f42 100%); color: white; border: 2px solid #1f352b; border-radius: 8px;">
+                  <h5 class="card-title" style="color: white;">Cozy Beanie</h5>
+                  <p class="card-text" style="color: white;">Warm and cozy for colder days, combining comfort with modern style. Perfect for staying warm while looking great year-round.</p>
+                </div>
+                <div class="card-footer bg-transparent border-0">
+                  <a href="#contact" class="btn btn-primary">Order</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="py-5">
+        <div class="container">
+          <h2 class="mb-4 text-center">Contact Us</h2>
+          <div class="row justify-content-center mb-5">
+            <div class="col-md-8">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Your name" required>
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="How can we help?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              </form>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.0980219151816!2d-118.24368092345157!3d34.05223027103261!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bf199e3b5555%3A0x123456789!2s123%20Ocean%20Ave%2C%20Los%20Angeles%2C%20CA%2090001!5e0!3m2!1sen!2sus!4v1234567890123" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Product Modals -->
+    <!-- Classic Baseball Cap Modal -->
+    <div class="modal fade" id="productModal1" tabindex="-1" aria-labelledby="productModal1Label" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="productModal1Label">Classic Baseball Cap</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="images/bluehat.webp" class="img-fluid mb-3" alt="Classic Baseball Cap">
+            <h6>Product Details</h6>
+            <p>Timeless and versatile, our baseball caps offer perfect sun protection and a clean, casual look. Great for any season and every outfit.</p>
+            <h6>Features:</h6>
+            <ul>
+              <li>Classic structured design</li>
+              <li>Breathable materials</li>
+              <li>Adjustable fit</li>
+              <li>UV sun protection</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="#contact" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Relaxed Bucket Hat Modal -->
+    <div class="modal fade" id="productModal2" tabindex="-1" aria-labelledby="productModal2Label" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="productModal2Label">Relaxed Bucket Hat</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="images/greenhat.webp" class="img-fluid mb-3" alt="Relaxed Bucket Hat">
+            <h6>Product Details</h6>
+            <p>Laid-back and comfortable with excellent sun protection. Perfect for beach days, outdoor adventures, and a casual, relaxed vibe.</p>
+            <h6>Features:</h6>
+            <ul>
+              <li>Relaxed, laid-back style</li>
+              <li>Wide brim for sun coverage</li>
+              <li>Lightweight and packable</li>
+              <li>Great for beach and outdoor activities</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="#contact" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cozy Beanie Modal -->
+    <div class="modal fade" id="productModal3" tabindex="-1" aria-labelledby="productModal3Label" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="productModal3Label">Cozy Beanie</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="images/beanie.webp" class="img-fluid mb-3" alt="Cozy Beanie">
+            <h6>Product Details</h6>
+            <p>Warm and cozy for colder days, combining comfort with modern style. Perfect for staying warm while looking great year-round.</p>
+            <h6>Features:</h6>
+            <ul>
+              <li>Warm and insulating</li>
+              <li>Modern style options</li>
+              <li>Comfortable fit</li>
+              <li>Perfect for cold weather</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <a href="#contact" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div>© <span id="year"></span> West Coast Hats</div>
+            <div class="small mt-1">
+              <div>123 Ocean Ave, Los Angeles, CA 90001</div>
+              <div>Call: <a href="tel:+1234567890" class="text-white">+1 (234) 567-890</a> • Email: <a href="mailto:hello@westcoasthats.com" class="text-white">hello@westcoasthats.com</a></div>
+              <div>Hours: Mon–Sat 10am–6pm</div>
+            </div>
+          </div>
+          <div class="col-md-6 text-md-end mt-3 mt-md-0">
+            <a href="https://instagram.com" class="text-white me-2" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://facebook.com" class="text-white me-2" target="_blank" rel="noopener">Facebook</a>
+            <a href="privacy.html" class="text-white">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script>
+      // Toggle navbar background on scroll
+      (function(){
+        var nav = document.querySelector('.site-nav');
+        function checkScroll(){
+          if(!nav) return;
+          if(window.scrollY > 60) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+        }
+        window.addEventListener('scroll', checkScroll);
+        document.addEventListener('DOMContentLoaded', checkScroll);
+      })();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

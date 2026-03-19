@@ -1,0 +1,54 @@
+/* Custom styles for West Coast Hats landing page */
+:root{
+  --hero-height: 60vh;
+  --accent: #c79a56;
+  --bg: #faf9f7;
+  --text: #222;
+}
+html{scroll-behavior:smooth}
+body{padding-top:70px;font-family:Montserrat,Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg)}
+
+/* Typography */
+h1,h2,h3,h4,h5{font-family:'Playfair Display', Georgia, serif}
+
+/* Navbar */
+.site-nav{background:transparent;transition:background .25s ease,box-shadow .25s ease;padding:1rem 0}
+.site-nav .navbar-brand{font-family:'Playfair Display',serif;font-weight:700;font-size:1.25rem;color:#fff}
+.site-nav .nav-link{color:rgba(255,255,255,0.95);text-transform:uppercase;letter-spacing:1px;padding:.5rem 1rem}
+.site-nav.scrolled{background:rgba(255,255,255,0.98);box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+.site-nav.scrolled .navbar-brand{color:var(--text)}
+.site-nav.scrolled .nav-link{color:var(--text)}
+
+/* Hero */
+.hero{
+  height:var(--hero-height);
+  display:flex;align-items:center;justify-content:center;
+  background: linear-gradient(180deg, #1f352b 0%, #2e4f42 100%);
+  background-size:cover;background-position:center;padding:3rem 0;color:#fff;
+}
+.hero h1{letter-spacing:1px;color:#fff;font-size:3rem}
+.hero p{color:rgba(255,255,255,0.9);font-size:1.125rem}
+.btn-outline-light{border-color:rgba(255,255,255,0.9);color:rgba(255,255,255,0.95)}
+.btn-outline-light:hover{background:rgba(255,255,255,0.06);color:#fff}
+
+/* Cards / Products */
+.product-card{border:0;border-radius:8px;overflow:hidden;transition:transform .22s ease,box-shadow .22s ease;background:#fff}
+.product-card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(20,20,20,0.08)}
+.product-card .card-title{font-family:'Playfair Display',serif;margin-bottom:.5rem}
+.product-card .card-text{color:#555}
+
+.btn-primary{background:var(--accent);border-color:var(--accent)}
+.btn-primary:hover{background:#b07d40;border-color:#b07d40}
+
+section h2{margin-top:0}
+footer a{text-decoration:none}
+
+@media(max-width:768px){
+  :root{--hero-height:45vh}
+  .hero h1{font-size:2rem}
+  .site-nav{padding:.5rem 0}
+}
+
+@media(max-width:768px){
+  :root{--hero-height:45vh}
+}
